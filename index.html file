@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Xpdf.io</title>
+</head>
+<body style="text-align:center; font-family:sans-serif;">
+
+  <h1>🚀 All-in-One Free Tools</h1>
+
+  <br><br>
+
+  <a href="https://www.ilovepdf.com/merge_pdf">
+    <button style="padding:10px 20px;">PDF Combine</button>
+  </a>
+
+  <br><br>
+
+  <a href="https://compressjpeg.com/">
+    <button style="padding:10px 20px;">Image Compress</button>
+  </a>
+
+  <br><br>
+
+  <a href="https://www.remove.bg/">
+    <button style="padding:10px 20px;">Background Remove</button>
+  </a>
+
+</body>
+</html>
